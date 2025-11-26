@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+.rules {
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.rules ul {
+    list-style-position: inside;
+    margin: 1rem 0;
+}
+
+.start-btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: #2a5298;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.start-btn:hover {
+    background: #1e3c72;
+}
+
+.game-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 800px;
+    width: 90%;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.player-info {
+    display: flex;
+    gap: 2rem;
+}
+
+#timer {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2a5298;
+}
+
+.question-container {
+    margin: 2rem 0;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.option-btn {
+    padding: 1rem;
+    border: 2px solid #2a5298;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.option-btn:hover {
+    background: #2a5298;
+    color: white;
+}
+
+.correct {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
+.incorrect {
+    background: #f44336;
+    color: white;
+    border-color: #f44336;
+}
+
+#result-screen {
+    text-align: center;
+}
+
+.play-again-btn {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.play-again-btn:hover {
+    background: #1e3c72;
+}
+
+@media (max-width: 600px) {
+    .options-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .status-bar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

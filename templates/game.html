@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Game - Permainan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+</head>
+<body>
+    <div class="game-container">
+        <div class="status-bar">
+            <div class="player-info">
+                <div id="player1-score">Player 1: 0</div>
+                <div id="player2-score">Player 2: 0</div>
+            </div>
+            <div id="timer">30</div>
+        </div>
+        
+        <div id="waiting-screen">
+            <h2>Menunggu pemain lain...</h2>
+        </div>
+        
+        <div id="game-screen" style="display: none;">
+            <div class="question-container">
+                <h2 id="question">Question goes here</h2>
+                <div class="options-container" id="options">
+                    <!-- Options will be added here dynamically -->
+                </div>
+            </div>
+        </div>
+        
+        <div id="result-screen" style="display: none;">
+            <h2>Game Selesai!</h2>
+            <div id="final-scores"></div>
+            <div id="winner"></div>
+            <button onclick="window.location.href='/'" class="play-again-btn">Main Lagi</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
